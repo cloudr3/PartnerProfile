@@ -273,11 +273,14 @@ video:hover{
     justify-content: space-around;
   }
   
-  
-  /* comic book cover image style */
-  
   .art-imgs {
     width: 150px;
+    border: 3px solid #aae7ff;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .art-imgs img {
     border: 3px solid #aae7ff;
     object-fit: cover;
     border-radius: 8px;
